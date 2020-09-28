@@ -1,4 +1,5 @@
 * [[recruitment]]
   * [[採用プロセス]]
 * [[growth]]
+  * [[目標管理]]
 * [[mental]]
